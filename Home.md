@@ -4,8 +4,10 @@ This app is an easy-to-use clone of the Goodreads website, with a spin on conten
 
 Please navigate to the links below for detailed information on the various aspects of this app.
 
-### [API Documentation](https://github.com/darabandev/rainy-day-flicks/wiki/API-Documentation)
+### [API Docs](https://github.com/darabandev/bit-flicks/wiki/API-Docs)
 
-### [Features List](https://github.com/darabandev/rainy-day-flicks/wiki/Feature-List)
+### [Database Schema](https://github.com/darabandev/bit-flicks/wiki/Database)
 
-### [User Stories](https://github.com/darabandev/rainy-day-flicks/wiki/User-Stories)
+### [Feature List](https://github.com/darabandev/bit-flicks/wiki/Feature-List)
+
+### [User Stories](https://github.com/darabandev/bit-flicks/wiki/User-Stories)
