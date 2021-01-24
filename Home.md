@@ -1,4 +1,4 @@
-Welcome to the Rainy Day Flicks wiki!
+Welcome to the Bit Flicks wiki!
 
 This app is an easy-to-use clone of the Goodreads website, with a spin on content. Instead of books, users can search for films, log what they've seen, and leave their thoughts on each film.
 
