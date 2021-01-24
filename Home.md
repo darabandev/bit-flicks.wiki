@@ -4,8 +4,8 @@ This app is an easy-to-use clone of the Goodreads website, with a spin on conten
 
 Please navigate to the links below for detailed information on the various aspects of this app.
 
-### [API Documentation](https://github.com/jon-wehner/blueprint/wiki/API-Documentation)
+### [API Documentation](https://github.com/darabandev/rainy-day-flicks/wiki/API-Documentation)
 
-### [Features List](https://github.com/jon-wehner/blueprint/wiki/Feature-List)
+### [Features List](https://github.com/darabandev/rainy-day-flicks/wiki/Feature-List)
 
-### [User Stories](https://github.com/jon-wehner/blueprint/wiki/User-Stories)
+### [User Stories](https://github.com/darabandev/rainy-day-flicks/wiki/User-Stories)
