@@ -50,7 +50,7 @@ Returns a Success or fail message.
 **Body Parameters**
 | Parameter | Type | Description | Notes |
 | :-------: | :--: | :---------: | :---: |
-| none | n/a | keyword being searched | required |
+| none | n/a | `GET` request without body | n/a |
 
 **Returns**
 

@@ -6,7 +6,7 @@ Please navigate to the links below for detailed information on the various aspec
 
 ### [API Docs](https://github.com/darabandev/bit-flicks/wiki/API-Docs)
 
-### [Database Schema](https://github.com/darabandev/bit-flicks/wiki/Database)
+### [Database Schema](https://github.com/darabandev/bit-flicks/wiki/Database-Schema)
 
 ### [Feature List](https://github.com/darabandev/bit-flicks/wiki/Feature-List)
 
