@@ -1,4 +1,4 @@
-<img src="Schema.jpg">
+<img src="Capture.PNG">
 
 ## Breakdown of Tables
 
