@@ -15,21 +15,20 @@
 
 - Users are able to create lists with their name of choice
 - Users are able to any film to any list
-- Each user starts with two empty lists, a "to watch" list, and a "watched" list
-- Users' films are automatically added to the "watched" list once logged
+- Each user starts with two empty lists, a "to watch" list, and a "seen" list
 
 # Movies
 
 - Users are able to search for movies via a third party API (TMDB)
-- Movies can be added to any list and logged by users once watched
+- Movies can be added to any list and logged by users
 - Users can leave brief reviews ("thoughts") on any movie they've seen
 
 # Thoughts
 
 - Upon seeing a movie, users can leave a brief thought on the movie's page
-- All users thoughts are visible to all users, this system can be used as a pseudo-forum for a given movie, if users wish to create a dialogue in their thoughts
+- All users thoughts are visible to all users, this system can be used as a pseudo-forum for a given movie, if users wish to create a dialogue with one another in their thoughts
 
 # Search
 
 - Users are able to utilize a text input to search
-- The query searches a third party API to return possible movie matches
+- The query searches a third party API and returns up to 10 potential matches
