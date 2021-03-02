@@ -1,6 +1,6 @@
 Welcome to the Bit Flicks wiki!
 
-This app is an easy-to-use clone of the Goodreads website, with a spin on content. Instead of books, users can search for films, log what they've seen, and leave their thoughts on each film.
+This is an easy-to-use app built for lovers of all things cinema.  Users can search, review, and categorize any movies of their choosing through Bit Flicks.
 
 Please navigate to the links below for detailed information on the various aspects of this app.
 
